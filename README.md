@@ -66,3 +66,12 @@ A surrogate key (Geo_ID) was created to ensure geographic uniqueness and clean r
 - Data Modeling (Star Schema)
 - Interactive Visualizations
 
+## 📸 Screenshots
+
+## 📌 Dashboard 1: Profit Decomposition & Root Cause Analysis
+Key Insight: Profit is primarily driven by the Central region, with the Technology category contributing the highest share. Within Technology, Copiers and Phones generate maximum profit, especially from the Consumer segment, indicating a strong opportunity to focus on high-margin products and customer groups.
+![](.png)
+
+## 📌 Dashboard 2: Executive Overview Dashboard
+Key Insight: The business shows a consistent upward trend in sales and profit over time. The Consumer segment contributes the largest share of revenue, while the Central and South regions lead in overall sales, highlighting stable growth and strong regional performance.
+![](.png)
